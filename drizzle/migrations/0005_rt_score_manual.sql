@@ -1,0 +1,1 @@
+ALTER TABLE public.titles ADD COLUMN rt_score_manual boolean NOT NULL DEFAULT false;

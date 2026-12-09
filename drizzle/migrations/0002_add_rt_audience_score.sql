@@ -1,0 +1,1 @@
+ALTER TABLE public.titles ADD COLUMN rt_audience_score smallint CHECK (rt_audience_score BETWEEN 0 AND 100);
